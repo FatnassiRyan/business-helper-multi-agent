@@ -1,0 +1,8 @@
+openai
+langchain-openai
+langchain-core
+langgraph
+pydantic
+typing-extensions
+ipython
+jupyter
