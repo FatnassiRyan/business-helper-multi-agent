@@ -22,7 +22,7 @@ specialized AI agents to generate a comprehensive business evaluation report.
   through an LLM-driven decision loop.
 - **Conditional Routing:** Dynamic workflow transitions based on the
   completeness of the collected information.
-- **Fan-out/Fan-in Architecture:** Parallel execution of specialized
+- **Fan-out/Fan-in Architecture:** Parallel execution of specia
   agents followed by report consolidation.
 - **Shared State Management:** Centralized conversation history and
   automatic merging of agent outputs using state reducers.
@@ -92,7 +92,7 @@ without overwriting individual reports.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/business-helper-multi-agent.git
+git clone https://github.com/FatnassiRyan/business-helper-multi-agent.git
 cd business-helper-multi-agent
 ```
 
